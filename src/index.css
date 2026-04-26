@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-cyan-accent: #00F0FF;
+  --color-bg-deep: #050505;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-[#E0E0E0] antialiased selection:bg-cyan-400 selection:text-black transition-colors duration-300;
+  }
+
+  body.light-theme {
+    @apply bg-[#F8F9FA] text-[#1A1A1A] selection:bg-cyan-200 selection:text-black;
+  }
+
+  .perspective-container {
+    perspective: 1000px;
+  }
+  
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+}
+
+.markdown-body {
+  @apply text-black/80 transition-colors;
+}
+
+.light-theme .markdown-body {
+  @apply text-zinc-800;
+}
+
+.markdown-body p {
+  @apply mb-4 leading-relaxed font-medium;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  @apply text-black font-black italic tracking-tighter mb-4 mt-8 uppercase;
+}
+
+.light-theme .markdown-body h1, 
+.light-theme .markdown-body h2, 
+.light-theme .markdown-body h3 {
+  @apply text-zinc-900;
+}
+
+.markdown-body h1 { @apply text-3xl; }
+.markdown-body h2 { @apply text-2xl; }
+.markdown-body h3 { @apply text-xl; }
+
+.markdown-body ul, .markdown-body ol {
+  @apply mb-4 pl-6 space-y-2;
+}
+
+.markdown-body li {
+  @apply list-disc font-semibold opacity-70 text-sm;
+}
+
+.markdown-body strong {
+  @apply text-black font-black;
+}
+
+.markdown-body blockquote {
+  @apply border-l-4 border-black/20 pl-4 py-1 italic mb-4 text-black/60;
+}
+
+/* Custom Citation Styling */
+.citation-tag {
+  @apply bg-black text-white px-2 py-0.5 text-[10px] font-mono font-bold align-middle mx-0.5;
+}
+
+/* Button Refinement */
+.process-btn {
+  @apply shadow-[0_0_0_rgba(0,240,255,0)] transition-all duration-300;
+}
+
+.process-btn:hover {
+  @apply shadow-[0_0_20px_rgba(0,240,255,0.4)];
+}
+
+.process-btn:active {
+  @apply shadow-[0_0_10px_rgba(0,240,255,0.2)];
+}

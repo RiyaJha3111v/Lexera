@@ -1,0 +1,6 @@
+{
+  "name": "LEXERA",
+  "description": "Advanced retrieval-augmented answer engine with factual verification, multi-hop reasoning, and grounded citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
